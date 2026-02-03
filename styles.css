@@ -1,0 +1,29 @@
+html{
+    background-color: rgb(22, 19, 19);
+}
+header img{
+    height: 300px;
+    width: 300px;
+}
+nav a{
+    color: rgb(255, 255, 255);  
+    font-size: 20px;
+    padding: 5px 15px;
+    font-family: Almendra;
+    background-color: rgba(131, 120, 120, 0.397);
+    border-radius: 20px 0px 20px 0px;
+    padding: 5px 15px;
+}
+header{
+    text-align: center;
+    margin: 10px;
+    padding: 10px;
+    background-color: rgb(51, 49, 49);
+}   
+nav a:hover{
+    background-color: rgb(68, 68, 68);
+    border-radius: 20px 0px 20px 0px;
+    box-shadow: 5px 5px 5px -1px rgb(103, 107, 105);
+    padding: 7px 20px;
+    transition: 0.3s;
+}
